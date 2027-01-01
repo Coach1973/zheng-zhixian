@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>鄭志先｜AI 工具客製化・為企業量身打造專用 AI</title>
+<meta name="description" content="元智大學工管系博士生鄭志先，十年製造業現場、五年 AI 實作，為企業量身打造專用 AI 工具與模型。">
+<meta property="og:title" content="鄭志先｜AI 工具客製化"><meta property="og:image" content="https://event.bymyway.com/curated/zheng-zhixian/images/photo-01.webp">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;color:#16233a;background:#f7f9fc;font-size:20px;line-height:1.7}
+img{max-width:100%;height:auto;display:block}small{font-size:inherit}section[id]{scroll-margin-top:84px}
+#bar{position:fixed;top:0;left:0;height:4px;background:linear-gradient(90deg,#f97316,#2563eb);width:0;z-index:60}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #e2e8f0}
+.nav{max-width:1180px;margin:auto;display:flex;align-items:center;gap:22px;padding:12px 20px}
+.brand{font-weight:900;font-size:24px;color:#0f2a5c;text-decoration:none;display:flex;gap:10px;align-items:center}
+.ball{width:34px;height:34px;border-radius:50%;background:conic-gradient(#2563eb,#f97316,#2563eb);animation:spin 10s linear infinite;flex:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.links{margin-left:auto;display:flex;gap:18px}.links a{color:#334155;text-decoration:none;font-weight:700;font-size:20px}
+#burger{display:none;margin-left:auto;background:#0f2a5c;color:#fff;border:0;border-radius:10px;padding:8px 16px;font-size:20px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#eaf2ff,#fff7ed)}
+#fx{position:absolute;inset:0;width:100%;height:100%}
+.hero-in{position:relative;max-width:1180px;margin:auto;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;padding:56px 20px;align-items:center}
+.kicker{color:#ea580c;font-weight:900;letter-spacing:.12em}
+h1{font-size:64px;line-height:1.15;margin:10px 0;color:#0f2a5c}h1 .hl{font-size:inherit;background:linear-gradient(90deg,#2563eb,#f97316);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:24px;color:#334155}.tags{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+.tag{background:#fff;border:1px solid #bfdbfe;color:#1d4ed8;border-radius:999px;padding:6px 16px;font-weight:700}
+.btn{display:inline-block;background:#ea580c;color:#fff;text-decoration:none;font-weight:900;padding:14px 28px;border-radius:14px;box-shadow:0 10px 24px rgba(234,88,12,.3)}
+.hero figure{margin:0;text-align:center}.hero figure img{width:min(360px,100%);margin:auto;border-radius:24px;box-shadow:0 24px 50px rgba(15,42,92,.25);aspect-ratio:480/970;object-fit:cover;object-position:50% 0}
+figcaption{color:#64748b;margin-top:10px}
+.stats{max-width:1180px;margin:-6px auto 0;padding:0 20px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;position:relative}
+.stat{background:#fff;border-radius:18px;padding:22px;text-align:center;box-shadow:0 8px 24px rgba(15,42,92,.08)}
+.stat .n{font-size:44px;font-weight:900;color:#ea580c;white-space:nowrap}.stat .n span{font-size:inherit}
+section{max-width:1180px;margin:auto;padding:64px 20px}h2{font-size:40px;color:#0f2a5c;margin:0 0 8px}.sub{color:#64748b;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 8px 24px rgba(15,42,92,.08);transition:transform .25s}
+.card:hover{transform:translateY(-6px)}.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card .p{padding:22px}.card h3{margin:0 0 8px;font-size:26px;color:#0f2a5c}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.reveal.on{opacity:1;transform:none}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.step{background:#0f2a5c;color:#fff;border-radius:18px;padding:24px}
+.step b{display:inline-flex;width:44px;height:44px;border-radius:50%;background:#f97316;align-items:center;justify-content:center;font-size:24px;box-shadow:0 6px 14px rgba(0,0,0,.3)}
+.media{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.media a{text-decoration:none;color:inherit}
+.wall{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.wall img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px}
+.cta{background:linear-gradient(135deg,#0f2a5c,#1d4ed8);color:#fff;border-radius:28px;padding:44px;text-align:center}
+.cta h2{color:#fff}footer{background:#0b1c3d;color:#cbd5e1;text-align:center;padding:36px 20px}footer a{color:#fdba74}
+@media(max-width:860px){.links{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;padding:16px 24px;box-shadow:0 16px 30px rgba(0,0,0,.12)}
+.links.open{display:flex}#burger{display:block}.hero-in{grid-template-columns:1fr;padding-top:36px}h1{font-size:44px}
+.stats,.grid,.media,.wall,.steps{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}}
+@media(max-width:520px){.stats,.grid,.media,.wall,.steps{grid-template-columns:1fr}}
+</style></head><body>
+<div id="bar"></div>
+<header><nav class="nav"><a class="brand" href="#top"><span class="ball"></span>鄭志先</a>
+<button id="burger" aria-label="選單">☰</button>
+<div class="links" id="links"><a href="#story">故事</a><a href="#service">服務</a><a href="#proof">實績</a><a href="#media">媒體報導</a><a href="#contact">合作邀請</a></div></nav></header>
+
+<div class="hero" id="top"><canvas id="fx"></canvas><div class="hero-in">
+<div><div class="kicker">AI 工具客製化</div>
+<h1>鄭志先<br><span class="hl">為企業量身打造專用 AI</span></h1>
+<p class="lead">元智大學工業工程與管理學系博士生，指導教授孫天龍。十年製造業現場、五年 AI 實作——不賣公版大模型，只做你企業專用的 AI 工具與模型。</p>
+<div class="tags"><span class="tag">AI Agent 客製化</span><span class="tag">企業 AI 落地顧問</span><span class="tag">BNI 真海盛線上分會</span></div>
+<a class="btn" href="#contact">談談你的企業 AI</a></div>
+<figure><img src="images/photo-01.webp" alt="鄭志先"><figcaption>鄭志先，元智大學工管系博士生</figcaption></figure>
+</div></div>
+
+<div class="stats">
+<div class="stat"><div class="n"><span data-count="10">10</span> 年</div>製造業主管實戰</div>
+<div class="stat"><div class="n"><span data-count="5">5</span> 年</div>AI 與巨量資料實作</div>
+<div class="stat"><div class="n"><span data-count="16">16</span>→<span data-count="4">4</span> 小時</div>稽核工時壓縮實績</div>
+<div class="stat"><div class="n"><span data-count="3">3</span> 家</div>現有合作廠商</div></div>
+
+<section id="story" class="reveal"><h2>從工廠現場，走進 AI 產學</h2>
+<p class="sub">生物機電工程背景，製造業近十年研發與組裝經驗：製圖、Coding、C 語言、PLC 機電整合、配管配線、SOP、參數最佳化、設備保養，他都親手做過。</p>
+<div class="grid2"><img src="images/photo-02.webp" alt="孫天龍教授與鄭志先" style="border-radius:20px">
+<div><p>2021 年起投入機器學習與巨量資料，現在在元智大學工管系模擬最佳化與先進資源規劃實驗室，於孫天龍教授指導下研究 AI Agent 與產學應用。</p>
+<p>他與教授攜手為桃園在地企業開發客製化 AI Agent——會計資料稽核、醫材資料庫優化，原本十六小時的工時，變成四個小時。</p>
+<p>他的定位一句話：像心臟專科醫師一樣聚焦，不做「公共澡堂」式的公版大模型，為企業量身打造專用 AI 工具與模型。</p></div></div></section>
+
+<section id="service" class="reveal"><h2>三大服務</h2><p class="sub">醫療製造、運輸、會計業已有合作廠商各一家。</p>
+<div class="grid">
+<article class="card"><img src="images/IMG-001.webp" alt="AI 稽核工作流"><div class="p"><h3>企業 AI 工具導入與人機協作</h3><p>設計工作流與專用模型，人工審核把關，大幅節省員工工時。</p></div></article>
+<article class="card"><img src="images/IMG-002.webp" alt="企業知識秘書 AI"><div class="p"><h3>客製化系統架構與軟體開發</h3><p>為企業撰寫專屬營運系統，從 ERP 到知識秘書 AI 助理。</p></div></article>
+<article class="card"><img src="images/IMG-003.webp" alt="製造業現場"><div class="p"><h3>半年期企業陪跑輔導</h3><p>導入、SOP 建立到售後疑難處理，陪企業把 AI 用到真的落地。</p></div></article>
+</div></section>
+
+<section class="reveal"><h2>為什麼是他</h2><p class="sub">三個賣點，別人沒有、無法模仿、少數人能做到。</p>
+<div class="steps">
+<div class="step"><b>1</b><h3>現場實戰</h3><p>十年製造業主管從無到有，懂設備、PLC、配管配線與調參數，不是純理論型講師。</p></div>
+<div class="step"><b>2</b><h3>正逆向拆解</h3><p>複雜問題階段化拆解，給定目標與來源就能拆出執行步驟。</p></div>
+<div class="step"><b>3</b><h3>當責客製</h3><p>受託必盡責完成，擅長製作工具、訓練企業專用模型與自動化工作流。</p></div>
+<div class="step"><b>4</b><h3>產學後盾</h3><p>元智工管博士研究與實驗室資源，方法論正朝論文與專利商轉推進。</p></div>
+</div></section>
+
+<section id="proof" class="reveal"><h2>競賽實績</h2>
+<p class="sub">2026 年 9 月，元智大學欣銓半導體書院首屆 AI Agent 競賽優勝。</p>
+<div class="grid2"><img src="images/photo-03.webp" alt="鄭志先獲優勝獎" style="border-radius:20px">
+<div><h3 style="font-size:30px;color:#0f2a5c">HarnessKB：半導體產業多模態知識秘書 AI 助理</h3>
+<p>23 組、41 名學生參賽，7 組晉級決賽；評分不只看任務完成度，還納入 Agent 治理與 Token 使用量——讓 AI 從展示型工具，變成企業可實際運用的「AI 員工」。</p></div></div></section>
+
+<section id="media" class="reveal"><h2>媒體報導</h2><p class="sub">點卡片看原文。</p>
+<div class="media">
+<a class="card" href="https://www.businesstoday.com.tw/article/category/183015/post/202606170041/" target="_blank" rel="noopener"><img src="images/photo-02.webp" alt="今周刊報導"><div class="p"><h3>今周刊產學專題</h3><p>產學聯手，桃園三校出招打造 AI 人才庫——孫天龍教授與博士生鄭志先展示客製化 AI Agent。</p></div></a>
+<a class="card" href="https://www.yzu.edu.tw/admin/pr/index.php/tw/news-tw/9251-20260618" target="_blank" rel="noopener"><img src="images/photo-07.webp" alt="元智大學新聞"><div class="p"><h3>元智大學公共事務室</h3><p>將 AI 技術融入教學與實作，開發客製化 AI Agent 優化桃園在地企業營運效率。</p></div></a>
+<a class="card" href="https://www.cna.com.tw/postwrite/chi/443819" target="_blank" rel="noopener"><img src="images/photo-03.webp" alt="中央社訊息平台"><div class="p"><h3>中央社訊息平台</h3><p>AI Agent 直攻半導體實戰，鄭志先以 HarnessKB 榮獲首屆競賽優勝。</p></div></a>
+<a class="card" href="https://www.ettoday.net/news/20260908/3233948.htm" target="_blank" rel="noopener"><img src="images/photo-03.webp" alt="ETtoday"><div class="p"><h3>ETtoday</h3><p>元智 AI Agent 競賽接軌半導體，5 團隊獲實習產學合作機會。</p></div></a>
+<a class="card" href="https://money.udn.com/money/story/5723/9741532" target="_blank" rel="noopener"><img src="images/photo-07.webp" alt="經濟日報"><div class="p"><h3>經濟日報</h3><p>AI Agent 變身半導體「AI 員工」，元智攜欣銓實戰育才。</p></div></a>
+<a class="card" href="https://taiwanhot.net/news/focus/1147439/AI+Agent%E7%9B%B4%E6%94%BB%E5%8D%8A%E5%B0%8E%E9%AB%94%E5%AF%A6%E6%88%B0+%E5%85%83%E6%99%BA%E6%94%9C%E6%AC%A3%E9%8A%93%E6%89%93%E9%80%A0%E7%94%A2%E5%AD%B8%E8%82%B2%E6%89%8D%E6%96%B0%E6%A8%A1%E5%BC%8F/77/%E6%A1%83%E5%9C%92" target="_blank" rel="noopener"><img src="images/photo-04.webp" alt="台灣好新聞"><div class="p"><h3>台灣好新聞</h3><p>AI Agent 直攻半導體實戰，元智攜欣銓打造產學育才新模式。</p></div></a>
+<a class="card" href="https://yznews.yzu.edu.tw/index.php/zh/yzu-head-news-zh/1055-4" target="_blank" rel="noopener"><img src="images/photo-05.webp" alt="元智大學新聞"><div class="p"><h3>元智大學新聞</h3><p>欣銓半導體書院首屆 AI Agent 競賽，HarnessKB 榮獲優勝。</p></div></a>
+<a class="card" href="http://www.iem.yzu.edu.tw/labfile/Simulation/English-members_study.html" target="_blank" rel="noopener"><img src="images/photo-02.webp" alt="實驗室成員"><div class="p"><h3>模擬最佳化與先進資源規劃實驗室</h3><p>鄭志先名列元智工管系實驗室博士生研究成員。</p></div></a>
+</div></section>
+
+<section class="reveal" id="wall"><h2>照片牆</h2>
+<div class="tags"><button class="tag fbtn" data-f="all">全部</button><button class="tag fbtn" data-f="mentor">產學現場</button><button class="tag fbtn" data-f="award">競賽優勝</button></div>
+<div class="wall">
+<img data-cat="mentor" src="images/photo-02.webp" alt="與孫天龍教授展示 AI Agent">
+<img data-cat="award" src="images/photo-03.webp" alt="AI Agent 競賽優勝">
+<img data-cat="award" src="images/photo-07.webp" alt="元智攜欣銓產學合作">
+<img data-cat="award" src="images/photo-04.webp" alt="競賽優勝團隊">
+<img data-cat="award" src="images/photo-05.webp" alt="競賽優勝團隊">
+<img data-cat="award" src="images/photo-06.webp" alt="競賽現場">
+</div></section>
+<div id="lb" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:99;align-items:center;justify-content:center"><img id="lbi" style="max-width:92%;max-height:92%;border-radius:16px"></div>
+
+<section id="contact" class="reveal"><div class="cta">
+<h2>你的企業，值得一個專用 AI</h2>
+<p>醫療與精密製造、會計與專業服務、運輸物流——想把重複作業變成標準化工作流，歡迎透過 BNI 真海盛線上分會引薦，或經推薦人吳怡靜、共同輔導吳大樹教練與陳佩君老師聯繫鄭志先。</p>
+<a class="btn" href="#top">回到頂部</a></div></section>
+
+<footer>
+<div>本網頁由 Muse AI 製作</div>
+<div>出品人 <a href="https://www.bymyway.com" target="_blank" rel="noopener">大樹教練</a></div>
+<div>友善連結 <a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">榮樹下</a></div>
+<div><a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a></div>
+</footer>
+<script>
+const b=document.getElementById('burger'),l=document.getElementById('links');
+b.onclick=()=>l.classList.toggle('open');l.querySelectorAll('a').forEach(a=>a.onclick=()=>l.classList.remove('open'));
+addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+document.querySelectorAll('[data-count]').forEach(el=>{const t=+el.dataset.count;let v=0;const s=setInterval(()=>{v++;el.textContent=v;if(v>=t)clearInterval(s)},60)});
+const c=document.getElementById('fx'),x=c.getContext('2d');let W,H,P=[];
+function rs(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight;P=Array.from({length:70},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*3+1,s:Math.random()*.7+.2,o:Math.random()*.6+.25}))}
+rs();addEventListener('resize',rs);
+(function loop(){x.clearRect(0,0,W,H);P.forEach(p=>{p.y-=p.s;if(p.y<-4){p.y=H+4;p.x=Math.random()*W}x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(249,115,22,${p.o})`;x.fill()});requestAnimationFrame(loop)})();
+document.querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{const f=b.dataset.f;document.querySelectorAll('.wall img').forEach(i=>i.style.display=(f=='all'||i.dataset.cat==f)?'':'none')});
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi');
+document.querySelectorAll('.wall img').forEach(i=>i.onclick=()=>{lbi.src=i.src;lb.style.display='flex'});
+lb.onclick=()=>lb.style.display='none';
+</script></body></html>
